@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helvetia University - CTPS 101 CBT</title>
+</head>
+<body>
+    <div>
+        <h1>Helvetia University</h1>
+        <h2>Critical Thinking and Problem Solving (CTPS 101) - Examination</h2>
+
+        <form>
+            <!-- User Information Section -->
+            <div>
+                <h3>Student Information</h3>
+                <div>
+                    <label for="department">Department Selection:</label><br>
+                    <select id="department" name="department">
+                        <option value="">--Select Department--</option>
+                        <option value="computer_science">Computer Science</option>
+                        <option value="engineering">Engineering</option>
+                        <option value="business">Business Administration</option>
+                        <option value="arts">Arts & Humanities</option>
+                        <option value="science">Natural Sciences</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label for="courseCode">Course Code:</label><br>
+                    <input type="text" id="courseCode" name="courseCode" placeholder="e.g., CTPS101">
+                </div>
+                <br>
+                <div>
+                    <label for="regNo">Registration Number:</label><br>
+                    <input type="text" id="regNo" name="regNo" placeholder="e.g., HVU/2023/001">
+                </div>
+                <br>
+                <div>
+                    <label for="fullName">Full Name:</label><br>
+                    <input type="text" id="fullName" name="fullName" placeholder="e.g., John Doe">
+                </div>
+                <br>
+                <div>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email" placeholder="e.g., student@helvetia.edu">
+                </div>
+            </div>
+            <hr><br> <!-- Separator for clarity -->
+
+            <!-- Question 1: Radio Input -->
+            <div>
+                <p>1. Which of the following best describes the primary goal of critical thinking?</p>
+                <div>
+                    <label>
+                        <input type="radio" id="q1-optionA" name="q1" value="A">
+                        A. To memorize and recall information effectively.
+                    </label><br>
+                    <label>
+                        <input type="radio" id="q1-optionB" name="q1" value="B">
+                        B. To evaluate information and arguments to form reasoned judgments.
+                    </label><br>
+                    <label>
+                        <input type="radio" id="q1-optionC" name="q1" value="C">
+                        C. To express personal opinions without challenge.
+                    </label><br>
+                    <label>
+                        <input type="radio" id="q1-optionD" name="q1" value="D">
+                        D. To quickly find any solution to a problem.
+                    </label>
+                </div>
+            </div>
+
+            <!-- Question 2: Radio Input -->
+            <div>
+                <p>2. When approaching a complex problem, what is the most effective initial step?</p>
+                <div>
+                    <label>
+                        <input type="radio" id="q2-optionA" name="q2" value="A">
+                        A. Immediately brainstorming solutions.
+                    </label><br>
+                    <label>
+                        <input type="radio" id="q2-optionB" name="q2" value="B">
+                        B. Clearly defining and understanding the problem.
+                    </label><br>
+                    <label>
+                        <input type="radio" id="q2-optionC" name="q2" value="C">
+                        C. Assigning blame for the problem's existence.
+                    </label><br>
+                    <label>
+                        <input type="radio" id="q2-optionD" name="q2" value="D">
+                        D. Seeking assistance from others before any personal analysis.
+                    </label>
+                </div>
+            </div>
+
+            <!-- Question 3: Checkbox Input -->
+            <div>
+                <p>3. Which of the following are common barriers to effective problem-solving? (Select all that apply)</p>
+                <div>
+                    <label>
+                        <input type="checkbox" id="q3-optionA" name="q3_barrier_a" value="confirmation_bias">
+                        A. Confirmation bias
+                    </label><br>
+                    <label>
+                        <input type="checkbox" id="q3-optionB" name="q3_barrier_b" value="open_mindedness">
+                        B. Open-mindedness
+                    </label><br>
+                    <label>
+                        <input type="checkbox" id="q3-optionC" name="q3_barrier_c" value="functional_fixedness">
+                        C. Functional fixedness
+                    </label><br>
+                    <label>
+                        <input type="checkbox" id="q3-optionD" name="q3_barrier_d" value="active_listening">
+                        D. Active listening
+                    </label><br>
+                    <label>
+                        <input type="checkbox" id="q3-optionE" name="q3_barrier_e" value="emotional_reasoning">
+                        E. Emotional reasoning
+                    </label>
+                </div>
+            </div>
+
+            <!-- Question 4: Checkbox Input -->
+            <div>
+                <p>4. To enhance your critical thinking skills, you should aim to: (Select all that apply)</p>
+                <div>
+                    <label>
+                        <input type="checkbox" id="q4-optionA" name="q4_enhance_a" value="question_assumptions">
+                        A. Question assumptions
+                    </label><br>
+                    <label>
+                        <input type="checkbox" id="q4-optionB" name="q4_enhance_b" value="rely_intuition">
+                        B. Rely solely on intuition
+                    </label><br>
+                    <label>
+                        <input type="checkbox" id="q4-optionC" name="q4_enhance_c" value="consider_perspectives">
+                        C. Consider multiple perspectives
+                    </label><br>
+                    <label>
+                        <input type="checkbox" id="q4-optionD" name="q4_enhance_d" value="analyze_evidence">
+                        D. Analyze evidence thoroughly
+                    </label><br>
+                    <label>
+                        <input type="checkbox" id="q4-optionE" name="q4_enhance_e" value="avoid_self_correction">
+                        E. Avoid self-correction
+                    </label>
+                </div>
+            </div>
+
+            <!-- Question 5: Text Area -->
+            <div>
+                <p>5. In your own words, explain the difference between inductive and deductive reasoning.</p>
+                <textarea id="q5-explanation" name="q5_explanation" rows="5" cols="50" placeholder="Your answer here..."></textarea>
+            </div>
+
+            <!-- Question 6: Radio Input -->
+            <div>
+                <p>6. A "fallacy" in critical thinking refers to:</p>
+                <div>
+                    <label>
+                        <input type="radio" id="q6-optionA" name="q6" value="A">
+                        A. A universally accepted truth.
+                    </label><br>
+                    <label>
+                        <input type="radio" id="q6-optionB" name="q6" value="B">
+                        B. A logical error that undermines an argument's validity.
+                    </label><br>
+                    <label>
+                        <input type="radio" id="q6-optionC" name="q6" value="C">
+                        C. A type of persuasive rhetoric.
+                    </label><br>
+                    <label>
+                        <input type="radio" id="q6-optionD" name="q6" value="D">
+                        D. A complex mathematical equation.
+                    </label>
+                </div>
+            </div>
+
+            <!-- Question 7: Radio Input -->
+            <div>
+                <p>7. What is the importance of "objective evidence" in forming a sound conclusion?</p>
+                <div>
+                    <label>
+                        <input type="radio" id="q7-optionA" name="q7" value="A">
+                        A. It is only relevant in scientific research.
+                    </label><br>
+                    <label>
+                        <input type="radio" id="q7-optionB" name="q7" value="B">
+                        B. It provides a subjective viewpoint.
+                    </label><br>
+                    <label>
+                        <input type="radio" id="q7-optionC" name="q7" value="C">
+                        C. It offers verifiable facts that are independent of personal feelings or interpretations.
+                    </label><br>
+                    <label>
+                        <input type="radio" id="q7-optionD" name="q7" value="D">
+                        D. It is used to confuse an audience.
+                    </label>
+                </div>
+            </div>
+
+            <!-- Question 8: Checkbox Input -->
+            <div>
+                <p>8. When evaluating a source of information, which of the following factors should you consider? (Select all that apply)</p>
+                <div>
+                    <label>
+                        <input type="checkbox" id="q8-optionA" name="q8_source_a" value="author_credentials">
+                        A. The author's credentials
+                    </label><br>
+                    <label>
+                        <input type="checkbox" id="q8-optionB" name="q8_source_b" value="publication_date">
+                        B. The publication date
+                    </label><br>
+                    <label>
+                        <input type="checkbox" id="q8-optionC" name="q8_source_c" value="emotional_impact">
+                        C. The emotional impact of the content
+                    </label><br>
+                    <label>
+                        <input type="checkbox" id="q8-optionD" name="q8_source_d" value="citations">
+                        D. The presence of citations
+                    </label><br>
+                    <label>
+                        <input type="checkbox" id="q8-optionE" name="q8_source_e" value="aesthetic_appeal">
+                        E. The aesthetic appeal of the website
+                    </label>
+                </div>
+            </div>
+
+            <!-- Question 9: Text Area -->
+            <div>
+                <p>9. Describe a real-world scenario where you applied critical thinking to solve a problem or make a decision. What steps did you take?</p>
+                <textarea id="q9-scenario" name="q9_scenario" rows="7" cols="50" placeholder="Your answer here..."></textarea>
+            </div>
+
+            <!-- Question 10: Text Area -->
+            <div>
+                <p>10. How can understanding cognitive biases help an individual make better decisions in their academic or professional life?</p>
+                <textarea id="q10-cognitive-bias" name="q10_cognitive_bias" rows="7" cols="50" placeholder="Your answer here..."></textarea>
+            </div>
+
+            <button type="submit">Submit Answers</button>
+        </form>
+    </div>
+</body>
+</html>
